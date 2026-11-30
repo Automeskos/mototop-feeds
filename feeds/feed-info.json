@@ -1,16 +1,16 @@
 {
-  "download_seconds": 19.11,
-  "source_bytes": 61259491,
-  "total_source_products": 5465,
-  "combined_unique_products": 4603,
-  "update_skus": 8238,
+  "download_seconds": 16.92,
+  "source_bytes": 61365848,
+  "total_source_products": 5474,
+  "combined_unique_products": 4606,
+  "update_skus": 8253,
   "inventory-update.xml": {
-    "skus": 8238,
-    "bytes": 1009709
+    "skus": 8253,
+    "bytes": 1011505
   },
   "warehouse-status.csv": {
-    "skus": 8238,
-    "bytes": 174410
+    "skus": 8253,
+    "bytes": 174639
   },
   "warehouse-check.json": {
     "samples": 10,
