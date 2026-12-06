@@ -1,12 +1,12 @@
 {
-  "download_seconds": 16.8,
-  "source_bytes": 59992968,
+  "download_seconds": 23.8,
+  "source_bytes": 59992966,
   "total_source_products": 5404,
   "combined_unique_products": 4538,
   "update_skus": 7930,
   "inventory-update.xml": {
     "skus": 7930,
-    "bytes": 969171
+    "bytes": 969170
   },
   "warehouse-status.csv": {
     "skus": 7930,
