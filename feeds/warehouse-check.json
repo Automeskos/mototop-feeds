@@ -149,7 +149,7 @@
       "fields": [
         {
           "path": "/feed/products/product[2]/quantity",
-          "value": "0"
+          "value": "-1"
         },
         {
           "path": "/feed/products/product[2]/stock_status",
